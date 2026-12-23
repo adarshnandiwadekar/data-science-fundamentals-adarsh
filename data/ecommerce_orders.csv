@@ -1,0 +1,254 @@
+order_id,order_date,region,category,customer_tier,customer_age,payment_method,quantity,unit_price,discount_pct,order_total,shipping_days,satisfaction_score,is_returned,review_text
+ORD-1001,2026-06-13,North,Books,Bronze,20,UPI,2,42.61,0.0,85.22,6,1,True,"Poor quality, requested a return."
+ORD-1002,2026-02-26,South,Electronics,Gold,24,UPI,1,467.37,10.0,420.63,5,5,False,"Exceeded expectations, works great."
+ORD-1003,2026-03-30,East,Books,Gold,31,Wallet,4,13.87,10.0,49.93,4,5,False,Excellent quality and fast delivery!
+ORD-1004,2026-06-19,North,Apparel,Bronze,41,UPI,1,123.31,0.0,123.31,6,5,False,"Exceeded expectations, works great."
+ORD-1005,2026-06-29,West,Home & Kitchen,Silver,39,UPI,1,158.88,5.0,150.94,4,4,False,Good value for the price.
+ORD-1006,2026-02-28,West,Books,Silver,44,Credit Card,4,17.92,0.0,71.68,8,3,False,Decent for the price paid.
+ORD-1007,2026-04-28,North,Electronics,Gold,24,Wallet,2,203.96,0.0,407.92,3,5,False,Excellent quality and fast delivery!
+ORD-1008,2026-02-09,East,Books,Silver,19,Credit Card,2,26.08,5.0,49.55,5,3,False,"Average quality, meets basic needs."
+ORD-1009,2026-06-24,West,Books,Gold,30,Debit Card,1,13.24,10.0,11.92,7,3,False,"Average quality, meets basic needs."
+ORD-1010,2026-06-10,North,Home & Kitchen,Silver,57,UPI,1,117.22,0.0,117.22,3,5,False,Excellent quality and fast delivery!
+ORD-1011,2026-01-29,West,Books,Gold,53,Debit Card,1,19.25,10.0,17.32,6,5,False,Excellent quality and fast delivery!
+ORD-1012,2026-06-18,South,Home & Kitchen,Bronze,38,Wallet,1,130.02,0.0,130.02,5,4,False,Happy with the purchase overall.
+ORD-1013,2026-06-16,South,Fitness,Silver,21,UPI,1,63.39,5.0,60.22,4,2,True,Delivery was delayed and item felt cheap.
+ORD-1014,2026-05-12,North,Home & Kitchen,Bronze,45,UPI,4,208.07,0.0,832.28,5,3,False,"Average quality, meets basic needs."
+ORD-1015,2026-06-18,South,Apparel,Silver,31,Credit Card,5,99.17,5.0,471.06,3,5,False,Excellent quality and fast delivery!
+ORD-1016,2026-04-19,North,Apparel,Gold,24,Credit Card,3,70.39,10.0,190.05,5,1,False,"Very disappointed, stopped working quickly."
+ORD-1017,2026-02-12,South,Apparel,Gold,65,Credit Card,1,35.58,10.0,32.02,7,3,False,Decent for the price paid.
+ORD-1018,2026-06-19,East,Electronics,Bronze,52,Credit Card,2,395.4,0.0,790.8,3,1,True,"Very disappointed, stopped working quickly."
+ORD-1019,2026-02-17,North,Electronics,Gold,52,Net Banking,4,117.53,10.0,423.11,2,4,False,"Solid product, arrived on time."
+ORD-1020,2026-02-22,East,Apparel,Bronze,48,UPI,1,98.96,0.0,98.96,3,5,False,"Best purchase this year, highly recommend."
+ORD-1021,2026-01-26,North,Electronics,Bronze,60,Debit Card,3,577.92,0.0,1733.76,6,4,False,Happy with the purchase overall.
+ORD-1022,2026-05-22,North,Home & Kitchen,Platinum,40,UPI,4,88.76,0.0,355.04,7,2,True,"Not great, had minor issues out of the box."
+ORD-1023,2026-05-10,South,Fitness,Gold,47,Credit Card,3,146.13,10.0,394.55,4,5,False,"Exceeded expectations, works great."
+ORD-1024,2026-05-24,North,Electronics,Gold,21,UPI,3,375.08,10.0,1012.72,5,2,True,Delivery was delayed and item felt cheap.
+ORD-1025,2026-06-24,North,Electronics,Gold,45,Net Banking,2,634.17,0.0,1268.34,4,5,False,
+ORD-1026,2026-03-27,East,Apparel,Silver,33,UPI,3,48.35,5.0,137.8,5,5,False,"Exceeded expectations, works great."
+ORD-1027,2026-03-31,South,Books,Bronze,62,Credit Card,1,39.02,0.0,39.02,7,3,False,Decent for the price paid.
+ORD-1028,2026-03-26,West,Electronics,Platinum,39,UPI,5,396.26,15.0,1684.11,5,4,False,Happy with the purchase overall.
+ORD-1029,2026-01-30,South,Home & Kitchen,Bronze,23,Net Banking,4,20.44,0.0,81.76,4,4,False,"Solid product, arrived on time."
+ORD-1030,2026-06-09,South,Books,Gold,31,Debit Card,2,31.83,10.0,57.29,2,4,False,"Solid product, arrived on time."
+ORD-1031,2026-06-23,East,Electronics,Silver,47,Net Banking,1,376.5,5.0,357.68,2,4,False,Happy with the purchase overall.
+ORD-1032,2026-05-02,East,Fitness,Gold,38,Credit Card,2,75.32,10.0,135.58,5,2,False,Delivery was delayed and item felt cheap.
+ORD-1033,2026-02-07,North,Electronics,Silver,63,Credit Card,4,320.53,5.0,1218.01,4,4,False,
+ORD-1034,2026-01-28,East,Electronics,Gold,52,Wallet,2,326.05,0.0,652.1,3,2,True,"Not great, had minor issues out of the box."
+ORD-1035,2026-04-24,East,Home & Kitchen,Silver,68,Wallet,1,135.94,0.0,135.94,2,5,False,"Best purchase this year, highly recommend."
+ORD-1036,2026-03-03,North,Electronics,Bronze,32,Debit Card,4,248.19,0.0,992.76,5,2,True,
+ORD-1037,2026-04-15,South,Apparel,Bronze,41,Net Banking,3,63.68,0.0,191.04,7,4,False,"Solid product, arrived on time."
+ORD-1038,2026-04-18,South,Books,Gold,44,UPI,1,30.95,10.0,27.86,5,4,False,"Solid product, arrived on time."
+ORD-1039,2026-02-02,West,Home & Kitchen,Platinum,39,Wallet,1,166.74,15.0,141.73,5,1,True,"Poor quality, requested a return."
+ORD-1040,2026-03-13,East,Books,Bronze,23,Credit Card,2,30.1,0.0,60.2,6,5,False,"Best purchase this year, highly recommend."
+ORD-1041,2026-01-11,East,Fitness,Bronze,42,Credit Card,1,143.51,0.0,143.51,7,4,False,Happy with the purchase overall.
+ORD-1042,2026-01-30,East,Electronics,Bronze,64,Wallet,1,60.54,0.0,60.54,7,5,False,"Best purchase this year, highly recommend."
+ORD-1043,2026-06-26,West,Electronics,Silver,42,Debit Card,2,559.43,5.0,1062.92,7,3,False,
+ORD-1044,2026-06-15,South,Books,Gold,30,Credit Card,1,28.38,0.0,28.38,4,4,False,Happy with the purchase overall.
+ORD-1045,2026-03-11,East,Fitness,Gold,48,Net Banking,2,105.99,10.0,190.78,6,2,False,"Not great, had minor issues out of the box."
+ORD-1046,2026-03-28,North,Books,Bronze,54,UPI,1,24.68,0.0,24.68,2,4,False,
+ORD-1047,2026-02-18,North,Books,Silver,38,UPI,2,40.46,5.0,76.87,4,3,False,"Okay product, packaging could be better."
+ORD-1048,2026-05-02,East,Apparel,Platinum,31,Wallet,2,56.35,15.0,95.8,4,3,False,Decent for the price paid.
+ORD-1049,2026-05-18,West,Home & Kitchen,Bronze,42,Net Banking,2,91.89,0.0,183.78,1,5,False,Excellent quality and fast delivery!
+ORD-1050,2026-05-17,North,Electronics,Bronze,55,Debit Card,1,466.94,0.0,466.94,2,4,False,"Solid product, arrived on time."
+ORD-1051,2026-04-23,South,Fitness,Bronze,24,Net Banking,1,41.05,0.0,41.05,2,2,False,Delivery was delayed and item felt cheap.
+ORD-1052,2026-05-23,East,Home & Kitchen,Gold,46,UPI,1,221.68,0.0,221.68,3,3,False,Decent for the price paid.
+ORD-1053,2026-01-16,East,Books,Platinum,49,UPI,1,37.4,15.0,31.79,4,2,True,Delivery was delayed and item felt cheap.
+ORD-1054,2026-03-15,East,Home & Kitchen,Silver,46,UPI,3,260.22,5.0,741.63,6,4,False,Good value for the price.
+ORD-1055,2026-06-15,North,Electronics,Bronze,36,Credit Card,1,145.38,0.0,145.38,3,2,False,"Not great, had minor issues out of the box."
+ORD-1056,2026-04-23,North,Electronics,Silver,56,Debit Card,1,410.25,5.0,389.74,4,4,False,Happy with the purchase overall.
+ORD-1057,2026-03-10,East,Books,Bronze,41,Wallet,4,38.62,0.0,154.48,2,4,False,"Solid product, arrived on time."
+ORD-1058,2026-06-21,North,Electronics,Silver,39,Net Banking,4,219.37,0.0,877.48,3,4,False,Good value for the price.
+ORD-1059,2026-04-14,West,Books,Bronze,,Wallet,1,29.71,0.0,29.71,3,4,False,Good value for the price.
+ORD-1060,2026-03-15,South,Home & Kitchen,Bronze,26,Wallet,2,227.82,0.0,455.64,3,1,True,"Very disappointed, stopped working quickly."
+ORD-1061,2026-06-15,West,Apparel,Gold,66,Wallet,1,103.18,10.0,92.86,2,2,True,Delivery was delayed and item felt cheap.
+ORD-1062,2026-03-12,East,Books,Bronze,61,Wallet,1,20.56,0.0,20.56,5,5,False,Excellent quality and fast delivery!
+ORD-1063,2026-04-25,South,Apparel,Silver,45,Wallet,4,62.15,0.0,248.6,5,4,False,
+ORD-1064,2026-05-02,East,Books,Bronze,47,UPI,1,31.28,0.0,31.28,4,4,False,"Solid product, arrived on time."
+ORD-1065,2026-01-04,East,Apparel,Silver,53,UPI,3,24.35,5.0,69.4,3,2,True,"Not great, had minor issues out of the box."
+ORD-1066,2026-06-10,East,Books,Gold,24,Credit Card,1,37.02,10.0,33.32,3,3,False,"Average quality, meets basic needs."
+ORD-1067,2026-06-12,East,Electronics,Bronze,30,Debit Card,1,591.57,0.0,591.57,4,2,True,Delivery was delayed and item felt cheap.
+ORD-1068,2026-06-06,West,Home & Kitchen,Bronze,,Wallet,1,57.21,0.0,57.21,6,3,False,"Okay product, packaging could be better."
+ORD-1069,2026-06-23,South,Electronics,Platinum,25,Wallet,5,225.99,15.0,960.46,3,5,False,"Best purchase this year, highly recommend."
+ORD-1070,2026-04-02,East,Fitness,Bronze,,Net Banking,2,73.45,0.0,146.9,5,5,False,"Exceeded expectations, works great."
+ORD-1071,2026-03-15,East,Electronics,Gold,59,UPI,2,430.15,10.0,774.27,4,5,False,"Exceeded expectations, works great."
+ORD-1072,2026-04-23,North,Apparel,Bronze,42,Debit Card,1,55.84,0.0,55.84,2,5,False,"Exceeded expectations, works great."
+ORD-1073,2026-02-12,North,Books,Silver,65,Debit Card,1,43.09,5.0,40.94,5,5,False,"Exceeded expectations, works great."
+ORD-1074,2026-05-23,South,Books,Bronze,59,Wallet,1,13.81,0.0,13.81,4,3,False,"Average quality, meets basic needs."
+ORD-1075,2026-06-22,North,Electronics,Gold,26,Wallet,2,243.44,10.0,438.19,3,4,False,Good value for the price.
+ORD-1076,2026-03-19,West,Electronics,Bronze,45,Wallet,1,127.08,0.0,127.08,3,5,False,"Best purchase this year, highly recommend."
+ORD-1077,2026-02-09,West,Home & Kitchen,Gold,25,Wallet,4,126.11,10.0,454.0,3,5,False,"Exceeded expectations, works great."
+ORD-1078,2026-05-20,West,Home & Kitchen,Bronze,60,Debit Card,1,69.35,0.0,69.35,5,4,False,Good value for the price.
+ORD-1079,2026-01-13,East,Electronics,Bronze,57,Wallet,3,169.15,0.0,507.45,2,3,False,
+ORD-1080,2026-02-07,West,Home & Kitchen,Gold,39,Credit Card,1,191.87,10.0,172.68,3,5,False,
+ORD-1081,2026-03-09,North,Books,Silver,,Credit Card,3,30.38,5.0,86.58,6,5,False,"Best purchase this year, highly recommend."
+ORD-1082,2026-05-14,South,Home & Kitchen,Bronze,24,Net Banking,1,240.3,0.0,240.3,5,4,False,Good value for the price.
+ORD-1083,2026-01-17,North,Home & Kitchen,Silver,60,Debit Card,2,119.04,5.0,226.18,3,5,False,"Best purchase this year, highly recommend."
+ORD-1084,2026-02-25,South,Fitness,Silver,28,Net Banking,2,98.54,5.0,187.23,4,3,False,"Okay product, packaging could be better."
+ORD-1085,2026-01-18,North,Electronics,Silver,67,Debit Card,2,536.12,5.0,1018.63,3,2,True,Delivery was delayed and item felt cheap.
+ORD-1086,2026-03-15,East,Apparel,Silver,26,UPI,1,34.34,0.0,34.34,4,3,False,Decent for the price paid.
+ORD-1087,2026-02-27,West,Books,Platinum,63,Wallet,2,36.84,15.0,62.63,7,3,False,"Okay product, packaging could be better."
+ORD-1088,2026-03-31,North,Books,Silver,48,Net Banking,2,11.27,0.0,22.54,3,2,True,"Not great, had minor issues out of the box."
+ORD-1089,2026-03-21,East,Books,Silver,57,Credit Card,1,49.52,0.0,49.52,5,4,False,"Solid product, arrived on time."
+ORD-1090,2026-02-25,East,Electronics,Silver,57,Debit Card,2,455.32,5.0,865.11,4,3,False,
+ORD-1091,2026-02-22,South,Electronics,Bronze,54,Debit Card,1,220.12,0.0,220.12,3,4,False,"Solid product, arrived on time."
+ORD-1092,2026-01-19,South,Books,Silver,45,Net Banking,3,51.29,5.0,146.18,5,4,False,"Solid product, arrived on time."
+ORD-1093,2026-01-06,West,Electronics,Platinum,44,Net Banking,4,548.38,15.0,1864.49,5,4,False,Happy with the purchase overall.
+ORD-1094,2026-03-28,North,Books,Bronze,60,Credit Card,1,32.94,0.0,32.94,3,3,False,"Average quality, meets basic needs."
+ORD-1095,2026-01-27,North,Electronics,Silver,55,Credit Card,3,152.17,5.0,433.68,4,4,False,Happy with the purchase overall.
+ORD-1096,2026-03-24,West,Home & Kitchen,Bronze,23,Credit Card,2,141.92,0.0,283.84,1,4,False,"Solid product, arrived on time."
+ORD-1097,2026-01-10,North,Books,Bronze,55,Credit Card,2,36.91,0.0,73.82,2,5,False,"Exceeded expectations, works great."
+ORD-1098,2026-06-04,South,Electronics,Bronze,,Credit Card,3,535.63,0.0,1606.89,3,2,True,"Not great, had minor issues out of the box."
+ORD-1099,2026-05-15,South,Electronics,Bronze,54,Debit Card,3,279.39,0.0,838.17,6,3,False,"Okay product, packaging could be better."
+ORD-1100,2026-03-06,East,Home & Kitchen,Platinum,63,UPI,2,106.67,15.0,181.34,5,3,False,"Average quality, meets basic needs."
+ORD-1101,2026-06-02,East,Electronics,Silver,46,Debit Card,2,536.98,0.0,1073.96,4,4,False,Good value for the price.
+ORD-1102,2026-04-03,South,Fitness,Bronze,51,Net Banking,5,56.79,0.0,283.95,2,3,False,Decent for the price paid.
+ORD-1103,2026-05-15,North,Apparel,Gold,21,UPI,1,89.66,10.0,80.69,3,5,False,"Best purchase this year, highly recommend."
+ORD-1104,2026-03-02,West,Home & Kitchen,Gold,31,Net Banking,1,80.84,0.0,80.84,2,5,False,"Best purchase this year, highly recommend."
+ORD-1105,2026-04-23,South,Apparel,Bronze,25,Wallet,1,67.33,0.0,67.33,2,1,True,"Very disappointed, stopped working quickly."
+ORD-1106,2026-03-14,North,Electronics,Silver,41,Wallet,1,134.15,0.0,134.15,2,3,False,"Okay product, packaging could be better."
+ORD-1107,2026-01-14,South,Apparel,Bronze,37,Credit Card,1,61.86,0.0,61.86,5,5,False,"Exceeded expectations, works great."
+ORD-1108,2026-06-28,West,Books,Silver,65,Wallet,1,8.25,5.0,7.84,2,5,False,"Exceeded expectations, works great."
+ORD-1109,2026-01-29,East,Electronics,Bronze,,UPI,3,298.99,0.0,896.97,7,4,False,Good value for the price.
+ORD-1110,2026-02-06,North,Electronics,Bronze,52,Wallet,2,297.02,0.0,594.04,6,5,False,"Best purchase this year, highly recommend."
+ORD-1111,2026-05-22,North,Books,Bronze,68,Net Banking,1,54.11,0.0,54.11,5,5,False,"Exceeded expectations, works great."
+ORD-1112,2026-02-04,North,Home & Kitchen,Gold,27,UPI,2,235.9,0.0,471.8,3,4,False,
+ORD-1113,2026-04-28,North,Electronics,Gold,68,Credit Card,1,235.94,10.0,212.35,5,1,True,
+ORD-1114,2026-06-17,South,Electronics,Bronze,50,Net Banking,4,494.7,0.0,1978.8,3,5,False,"Best purchase this year, highly recommend."
+ORD-1115,2026-03-10,West,Books,Bronze,64,Wallet,1,54.77,0.0,54.77,5,3,False,Decent for the price paid.
+ORD-1116,2026-04-24,South,Electronics,Gold,,Debit Card,1,416.99,10.0,375.29,5,5,False,"Exceeded expectations, works great."
+ORD-1117,2026-04-04,South,Books,Bronze,43,Credit Card,2,14.71,0.0,29.42,5,5,False,Excellent quality and fast delivery!
+ORD-1118,2026-06-04,North,Apparel,Bronze,34,Net Banking,2,110.39,0.0,220.78,4,4,False,Good value for the price.
+ORD-1119,2026-02-17,South,Apparel,Silver,27,Debit Card,2,111.87,5.0,212.55,2,5,False,"Exceeded expectations, works great."
+ORD-1120,2026-02-14,West,Apparel,Bronze,29,Debit Card,2,98.48,0.0,196.96,3,3,False,Decent for the price paid.
+ORD-1121,2026-06-13,North,Apparel,Bronze,27,UPI,1,114.01,0.0,114.01,3,4,False,Good value for the price.
+ORD-1122,2026-01-17,South,Fitness,Gold,48,Wallet,1,100.98,10.0,90.88,6,2,True,"Not great, had minor issues out of the box."
+ORD-1123,2026-02-02,West,Books,Silver,29,UPI,1,44.09,5.0,41.89,6,4,False,Happy with the purchase overall.
+ORD-1124,2026-02-27,South,Fitness,Gold,51,Credit Card,2,68.62,10.0,123.52,2,2,True,Delivery was delayed and item felt cheap.
+ORD-1125,2026-02-13,East,Books,Silver,55,Wallet,3,9.94,5.0,28.33,7,3,False,Decent for the price paid.
+ORD-1126,2026-01-08,South,Home & Kitchen,Bronze,22,Debit Card,3,145.57,0.0,436.71,3,3,False,"Okay product, packaging could be better."
+ORD-1127,2026-05-04,South,Apparel,Bronze,48,Debit Card,3,106.77,0.0,320.31,5,4,False,"Solid product, arrived on time."
+ORD-1128,2026-03-05,North,Electronics,Platinum,65,Wallet,5,297.97,0.0,1489.85,5,5,False,Excellent quality and fast delivery!
+ORD-1129,2026-05-08,West,Apparel,Gold,,Net Banking,4,17.9,10.0,64.44,5,3,False,Decent for the price paid.
+ORD-1130,2026-06-22,South,Home & Kitchen,Gold,,Net Banking,1,54.82,10.0,49.34,4,4,False,
+ORD-1131,2026-05-24,North,Home & Kitchen,Bronze,40,Wallet,2,137.09,0.0,274.18,3,2,True,"Not great, had minor issues out of the box."
+ORD-1132,2026-02-06,North,Apparel,Silver,51,Credit Card,2,19.86,0.0,39.72,3,4,False,Happy with the purchase overall.
+ORD-1133,2026-03-23,North,Fitness,Gold,,Debit Card,2,137.93,10.0,248.27,2,4,False,Good value for the price.
+ORD-1134,2026-04-17,East,Books,Gold,33,Credit Card,1,36.05,10.0,32.45,4,5,False,"Best purchase this year, highly recommend."
+ORD-1135,2026-05-03,North,Home & Kitchen,Silver,63,Net Banking,2,58.42,5.0,111.0,5,1,True,"Poor quality, requested a return."
+ORD-1136,2026-01-16,East,Apparel,Silver,41,Net Banking,1,80.68,5.0,76.65,4,5,False,"Best purchase this year, highly recommend."
+ORD-1137,2026-06-24,East,Home & Kitchen,Silver,63,UPI,1,268.91,5.0,255.46,8,5,False,"Exceeded expectations, works great."
+ORD-1138,2026-05-03,South,Fitness,Gold,41,Debit Card,2,76.13,10.0,137.03,3,5,False,Excellent quality and fast delivery!
+ORD-1139,2026-03-16,North,Fitness,Bronze,25,Net Banking,2,150.51,0.0,301.02,5,4,False,Happy with the purchase overall.
+ORD-1140,2026-03-03,North,Home & Kitchen,Silver,,UPI,1,33.65,0.0,33.65,3,2,False,Delivery was delayed and item felt cheap.
+ORD-1141,2026-04-15,East,Fitness,Silver,66,UPI,1,170.69,5.0,162.16,7,4,False,Good value for the price.
+ORD-1142,2026-02-14,South,Books,Platinum,37,Credit Card,1,54.87,15.0,46.64,5,5,False,Excellent quality and fast delivery!
+ORD-1143,2026-03-18,East,Electronics,Platinum,26,Debit Card,2,319.88,15.0,543.8,5,4,False,Happy with the purchase overall.
+ORD-1144,2026-04-28,East,Home & Kitchen,Bronze,44,Debit Card,2,225.6,0.0,451.2,4,3,False,Decent for the price paid.
+ORD-1145,2026-03-25,North,Home & Kitchen,Bronze,56,UPI,4,144.14,0.0,576.56,3,3,False,"Average quality, meets basic needs."
+ORD-1146,2026-03-08,East,Home & Kitchen,Bronze,68,Credit Card,1,141.0,0.0,141.0,5,5,False,Excellent quality and fast delivery!
+ORD-1147,2026-06-13,West,Apparel,Silver,67,UPI,1,134.67,5.0,127.94,6,4,False,Happy with the purchase overall.
+ORD-1148,2026-02-25,East,Home & Kitchen,Silver,54,Credit Card,2,156.63,5.0,297.6,4,5,False,Excellent quality and fast delivery!
+ORD-1149,2026-05-27,South,Electronics,Gold,51,Net Banking,1,115.33,10.0,103.8,6,5,False,"Best purchase this year, highly recommend."
+ORD-1150,2026-01-15,East,Home & Kitchen,Bronze,,Credit Card,3,122.95,0.0,368.85,5,4,False,Good value for the price.
+ORD-1151,2026-05-19,West,Fitness,Bronze,43,Net Banking,1,24.41,0.0,24.41,5,4,False,"Solid product, arrived on time."
+ORD-1152,2026-04-07,North,Fitness,Gold,65,UPI,1,150.01,10.0,135.01,1,4,False,Good value for the price.
+ORD-1153,2026-01-06,West,Apparel,Gold,26,Net Banking,3,81.49,10.0,220.02,3,5,False,
+ORD-1154,2026-06-19,South,Books,Gold,22,Credit Card,1,19.31,10.0,17.38,5,4,False,Good value for the price.
+ORD-1155,2026-04-13,South,Home & Kitchen,Gold,39,Credit Card,5,56.44,10.0,253.98,6,4,False,Good value for the price.
+ORD-1156,2026-06-19,South,Apparel,Bronze,50,Wallet,3,133.57,0.0,400.71,3,4,False,
+ORD-1157,2026-03-30,West,Home & Kitchen,Gold,64,Debit Card,1,201.04,10.0,180.94,5,3,False,"Okay product, packaging could be better."
+ORD-1158,2026-01-15,East,Fitness,Silver,53,UPI,1,96.46,5.0,91.64,6,2,True,Delivery was delayed and item felt cheap.
+ORD-1159,2026-01-14,North,Home & Kitchen,Silver,19,Credit Card,3,68.92,0.0,206.76,2,5,False,Excellent quality and fast delivery!
+ORD-1160,2026-01-31,East,Books,Platinum,48,Wallet,1,41.08,15.0,34.92,4,3,False,"Okay product, packaging could be better."
+ORD-1161,2026-03-20,North,Apparel,Silver,,Credit Card,2,115.35,0.0,230.7,4,3,False,Decent for the price paid.
+ORD-1162,2026-02-07,North,Home & Kitchen,Silver,54,Net Banking,1,96.75,5.0,91.91,5,4,False,Happy with the purchase overall.
+ORD-1163,2026-03-28,North,Books,Platinum,60,Net Banking,2,29.66,15.0,50.42,5,3,False,Decent for the price paid.
+ORD-1164,2026-01-09,West,Electronics,Gold,19,Credit Card,1,507.43,0.0,507.43,6,3,False,"Okay product, packaging could be better."
+ORD-1165,2026-04-06,North,Home & Kitchen,Platinum,37,Net Banking,1,191.41,15.0,162.7,4,4,False,
+ORD-1166,2026-06-28,East,Books,Platinum,41,Credit Card,2,51.15,15.0,86.95,4,4,False,"Solid product, arrived on time."
+ORD-1167,2026-01-21,South,Apparel,Silver,49,UPI,3,52.5,5.0,149.62,7,1,True,
+ORD-1168,2026-01-03,East,Electronics,Gold,,Debit Card,3,387.34,10.0,1045.82,4,4,False,Happy with the purchase overall.
+ORD-1169,2026-05-26,South,Electronics,Bronze,67,Debit Card,2,589.08,0.0,1178.16,5,5,False,"Exceeded expectations, works great."
+ORD-1170,2026-01-20,North,Home & Kitchen,Silver,63,Net Banking,2,196.03,5.0,372.46,4,5,False,"Best purchase this year, highly recommend."
+ORD-1171,2026-03-30,North,Apparel,Gold,47,Debit Card,2,90.65,10.0,163.17,6,4,False,"Solid product, arrived on time."
+ORD-1172,2026-05-22,West,Apparel,Silver,28,Net Banking,2,25.71,0.0,51.42,4,4,False,Happy with the purchase overall.
+ORD-1173,2026-02-09,East,Apparel,Bronze,51,Credit Card,1,132.87,0.0,132.87,5,4,False,Good value for the price.
+ORD-1174,2026-01-23,South,Electronics,Silver,54,Debit Card,1,567.55,5.0,539.17,5,5,False,Excellent quality and fast delivery!
+ORD-1175,2026-05-27,South,Home & Kitchen,Bronze,35,Debit Card,1,98.29,0.0,98.29,3,4,False,Happy with the purchase overall.
+ORD-1176,2026-06-10,South,Home & Kitchen,Silver,40,UPI,4,99.21,5.0,377.0,5,4,False,"Solid product, arrived on time."
+ORD-1177,2026-06-16,West,Electronics,Bronze,34,UPI,1,334.8,0.0,334.8,3,4,False,"Solid product, arrived on time."
+ORD-1178,2026-04-11,South,Fitness,Bronze,32,Wallet,3,54.35,0.0,163.05,7,4,False,"Solid product, arrived on time."
+ORD-1179,2026-06-27,North,Books,Gold,57,Net Banking,1,14.54,10.0,13.09,5,3,False,"Okay product, packaging could be better."
+ORD-1180,2026-05-17,South,Fitness,Silver,24,Wallet,5,25.43,0.0,127.15,6,5,False,Excellent quality and fast delivery!
+ORD-1181,2026-06-18,East,Electronics,Silver,,Wallet,2,640.08,5.0,1216.15,4,4,False,Happy with the purchase overall.
+ORD-1182,2026-05-13,East,Home & Kitchen,Bronze,20,Debit Card,3,121.69,0.0,365.07,1,4,False,"Solid product, arrived on time."
+ORD-1183,2026-04-17,West,Electronics,Gold,23,UPI,1,255.74,0.0,255.74,3,2,False,Delivery was delayed and item felt cheap.
+ORD-1184,2026-01-06,West,Home & Kitchen,Silver,46,UPI,2,261.78,5.0,497.38,4,4,False,Good value for the price.
+ORD-1185,2026-04-14,East,Electronics,Silver,67,Net Banking,2,62.66,5.0,119.05,3,4,False,Good value for the price.
+ORD-1186,2026-05-28,North,Books,Bronze,39,Debit Card,1,17.26,0.0,17.26,3,4,False,Happy with the purchase overall.
+ORD-1187,2026-04-11,East,Apparel,Gold,34,Wallet,2,36.57,0.0,73.14,6,4,False,Good value for the price.
+ORD-1188,2026-04-06,East,Apparel,Silver,30,UPI,1,86.85,5.0,82.51,3,4,False,"Solid product, arrived on time."
+ORD-1189,2026-03-15,North,Apparel,Silver,45,Credit Card,4,123.19,5.0,468.12,5,4,False,"Solid product, arrived on time."
+ORD-1190,2026-04-24,South,Electronics,Bronze,66,UPI,1,221.71,0.0,221.71,6,3,False,"Okay product, packaging could be better."
+ORD-1191,2026-05-21,South,Home & Kitchen,Bronze,25,Wallet,1,234.05,0.0,234.05,7,4,False,Happy with the purchase overall.
+ORD-1192,2026-03-05,North,Fitness,Silver,66,Debit Card,1,192.16,0.0,192.16,5,2,False,"Not great, had minor issues out of the box."
+ORD-1193,2026-06-06,East,Electronics,Bronze,37,UPI,3,537.19,0.0,1611.57,2,3,False,"Okay product, packaging could be better."
+ORD-1194,2026-05-12,West,Home & Kitchen,Bronze,64,Net Banking,5,258.88,0.0,1294.4,4,2,False,Delivery was delayed and item felt cheap.
+ORD-1195,2026-06-23,South,Electronics,Silver,42,Net Banking,1,271.98,0.0,271.98,4,5,False,"Exceeded expectations, works great."
+ORD-1196,2026-03-25,East,Books,Gold,53,Credit Card,1,42.35,10.0,38.12,3,3,False,"Okay product, packaging could be better."
+ORD-1197,2026-02-24,South,Apparel,Bronze,48,Wallet,2,87.24,0.0,174.48,3,1,True,
+ORD-1198,2026-02-10,South,Electronics,Platinum,36,UPI,4,647.39,0.0,2589.56,6,3,False,"Okay product, packaging could be better."
+ORD-1199,2026-03-06,North,Home & Kitchen,Silver,,Credit Card,1,123.05,5.0,116.9,4,4,False,Good value for the price.
+ORD-1200,2026-06-01,North,Home & Kitchen,Bronze,65,Debit Card,5,232.45,0.0,1162.25,7,2,True,Delivery was delayed and item felt cheap.
+ORD-1201,2026-03-22,South,Apparel,Bronze,32,UPI,2,95.2,0.0,190.4,2,3,False,"Average quality, meets basic needs."
+ORD-1202,2026-04-16,East,Apparel,Bronze,27,Credit Card,1,32.5,0.0,32.5,3,3,False,Decent for the price paid.
+ORD-1203,2026-01-22,North,Home & Kitchen,Gold,66,Debit Card,2,222.53,0.0,445.06,3,4,False,Happy with the purchase overall.
+ORD-1204,2026-01-14,East,Books,Bronze,42,Net Banking,1,13.3,0.0,13.3,3,4,False,Good value for the price.
+ORD-1205,2026-04-10,West,Home & Kitchen,Bronze,,UPI,4,218.31,0.0,873.24,5,3,False,
+ORD-1206,2026-04-12,South,Home & Kitchen,Silver,24,Net Banking,1,130.13,5.0,123.62,4,4,False,Happy with the purchase overall.
+ORD-1207,2026-02-22,West,Electronics,Bronze,22,Wallet,3,428.75,0.0,1286.25,6,4,False,"Solid product, arrived on time."
+ORD-1208,2026-01-30,South,Home & Kitchen,Bronze,52,UPI,2,51.06,0.0,102.12,5,3,False,Decent for the price paid.
+ORD-1209,2026-03-08,North,Electronics,Gold,55,Debit Card,1,488.43,0.0,488.43,3,4,False,"Solid product, arrived on time."
+ORD-1210,2026-04-27,South,Electronics,Gold,33,UPI,1,267.45,10.0,240.7,6,4,False,Good value for the price.
+ORD-1211,2026-01-12,West,Electronics,Bronze,45,Debit Card,1,276.7,0.0,276.7,5,5,False,Excellent quality and fast delivery!
+ORD-1212,2026-04-17,West,Apparel,Gold,21,Wallet,2,61.6,0.0,123.2,3,3,False,"Average quality, meets basic needs."
+ORD-1213,2026-04-30,West,Books,Bronze,56,Credit Card,1,34.0,0.0,34.0,3,4,False,Good value for the price.
+ORD-1214,2026-05-20,East,Electronics,Bronze,,Net Banking,2,59.47,0.0,118.94,4,4,False,Happy with the purchase overall.
+ORD-1215,2026-04-07,West,Books,Bronze,,Wallet,1,54.21,0.0,54.21,5,3,False,Decent for the price paid.
+ORD-1216,2026-04-16,East,Apparel,Platinum,22,Credit Card,2,87.6,15.0,148.92,4,4,False,Good value for the price.
+ORD-1217,2026-03-02,North,Books,Platinum,56,Net Banking,2,40.93,15.0,69.58,4,3,False,"Average quality, meets basic needs."
+ORD-1218,2026-02-12,South,Apparel,Bronze,29,Debit Card,1,135.58,0.0,135.58,5,3,False,"Okay product, packaging could be better."
+ORD-1219,2026-06-28,East,Electronics,Gold,20,UPI,1,100.18,10.0,90.16,2,3,False,"Okay product, packaging could be better."
+ORD-1220,2026-05-23,East,Electronics,Silver,44,UPI,1,118.48,0.0,118.48,4,3,False,Decent for the price paid.
+ORD-1221,2026-06-15,North,Home & Kitchen,Platinum,40,Credit Card,1,25.67,0.0,25.67,3,5,False,"Exceeded expectations, works great."
+ORD-1222,2026-01-13,North,Home & Kitchen,Gold,36,Net Banking,1,148.99,10.0,134.09,4,3,False,"Average quality, meets basic needs."
+ORD-1223,2026-01-09,East,Home & Kitchen,Silver,52,Net Banking,2,127.12,5.0,241.53,4,3,False,Decent for the price paid.
+ORD-1224,2026-01-05,West,Books,Bronze,20,Wallet,1,44.73,0.0,44.73,5,3,False,"Average quality, meets basic needs."
+ORD-1225,2026-01-08,West,Books,Bronze,66,Net Banking,3,32.88,0.0,98.64,5,4,False,
+ORD-1226,2026-02-26,East,Fitness,Bronze,20,UPI,2,53.57,0.0,107.14,4,4,False,"Solid product, arrived on time."
+ORD-1227,2026-05-26,East,Home & Kitchen,Bronze,58,Net Banking,1,160.95,0.0,160.95,6,1,True,"Very disappointed, stopped working quickly."
+ORD-1228,2026-03-29,East,Fitness,Gold,42,Debit Card,1,30.03,0.0,30.03,5,2,True,"Not great, had minor issues out of the box."
+ORD-1229,2026-06-19,South,Electronics,Bronze,54,UPI,2,635.4,0.0,1270.8,3,3,False,Decent for the price paid.
+ORD-1230,2026-04-02,North,Home & Kitchen,Bronze,68,Debit Card,1,210.84,0.0,210.84,3,1,False,"Very disappointed, stopped working quickly."
+ORD-1231,2026-02-16,East,Fitness,Platinum,59,UPI,1,147.21,15.0,125.13,4,3,False,"Average quality, meets basic needs."
+ORD-1232,2026-06-21,East,Fitness,Silver,22,Debit Card,2,60.36,5.0,114.68,5,5,False,"Best purchase this year, highly recommend."
+ORD-1233,2026-04-18,West,Fitness,Silver,47,Net Banking,1,88.95,0.0,88.95,5,5,False,
+ORD-1234,2026-01-09,North,Apparel,Platinum,40,Credit Card,4,57.73,15.0,196.28,2,2,False,"Not great, had minor issues out of the box."
+ORD-1235,2026-01-08,South,Home & Kitchen,Silver,35,Net Banking,1,60.85,5.0,57.81,5,4,False,"Solid product, arrived on time."
+ORD-1236,2026-03-02,North,Apparel,Silver,57,Net Banking,1,34.2,5.0,32.49,6,3,False,"Average quality, meets basic needs."
+ORD-1237,2026-01-07,North,Home & Kitchen,Platinum,43,Net Banking,1,239.38,15.0,203.47,2,2,True,"Not great, had minor issues out of the box."
+ORD-1238,2026-01-12,North,Apparel,Bronze,45,Debit Card,1,85.53,0.0,85.53,4,2,False,Delivery was delayed and item felt cheap.
+ORD-1239,2026-05-22,North,Apparel,Silver,21,Wallet,4,100.88,5.0,383.34,4,4,False,Happy with the purchase overall.
+ORD-1240,2026-05-27,East,Home & Kitchen,Bronze,46,Net Banking,5,64.95,0.0,324.75,6,5,False,
+ORD-1241,2026-06-24,South,Fitness,Silver,36,Wallet,4,70.09,0.0,280.36,6,4,False,Good value for the price.
+ORD-1242,2026-06-29,East,Home & Kitchen,Silver,25,Net Banking,2,58.91,5.0,111.93,5,5,False,Excellent quality and fast delivery!
+ORD-1243,2026-03-15,West,Fitness,Gold,21,Debit Card,1,95.37,10.0,85.83,5,2,True,"Not great, had minor issues out of the box."
+ORD-1244,2026-06-26,North,Books,Platinum,63,Debit Card,3,8.95,15.0,22.82,4,3,False,"Average quality, meets basic needs."
+ORD-1245,2026-02-04,South,Books,Gold,67,Debit Card,1,20.66,10.0,18.59,5,5,False,"Exceeded expectations, works great."
+ORD-1246,2026-01-15,South,Electronics,Bronze,31,Wallet,3,289.05,0.0,867.15,5,4,False,Good value for the price.
+ORD-1247,2026-01-09,South,Fitness,Gold,47,Debit Card,1,92.41,10.0,83.17,6,3,False,"Okay product, packaging could be better."
+ORD-1248,2026-05-31,East,Apparel,Gold,55,Debit Card,2,108.62,10.0,195.52,3,4,False,Good value for the price.
+ORD-1249,2026-02-26,East,Home & Kitchen,Bronze,33,Net Banking,3,153.45,0.0,460.35,3,2,True,"Not great, had minor issues out of the box."
+ORD-1250,2026-06-14,North,Fitness,Gold,25,Net Banking,1,68.9,10.0,62.01,3,5,False,
+ORD-1001,2026-06-13,North,Books,Bronze,20,UPI,2,42.61,0.0,85.22,6,1,True,"Poor quality, requested a return."
+ORD-1002,2026-02-26,South,Electronics,Gold,24,UPI,1,467.37,10.0,420.63,5,5,False,"Exceeded expectations, works great."
+ORD-1003,2026-03-30,East,Books,Gold,31,Wallet,4,13.87,10.0,49.93,4,5,False,Excellent quality and fast delivery!
